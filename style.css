@@ -1,0 +1,48 @@
+nav ul {
+    list-style: none;
+    padding: 0;
+    background: #333;
+    text-align: center;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: rgb(255, 5, 159);
+    text-decoration: none;
+    font-size: 22px;
+}
+main {
+    background: rgb(205, 149, 149);
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    box-shadow: 0px 0px 10px gray;
+}
+img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: #333;
+    transform: scale(0.9);
+}
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+@import
+    url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+}
+nav ul li a:hover {
+    color: #FFD700;
+}
